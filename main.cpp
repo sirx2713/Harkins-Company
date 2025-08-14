@@ -12,7 +12,7 @@ int main() {
     double bonus_rate;
     double bonus;
 
-    for (int i = 0; i <= number_of_salesperson; i++) {
+    for (int i = 1; i <= number_of_salesperson; i++) {
 
         //Getting the salesperson detail
         std::cout<<"Please enter your salesperson:  ";
